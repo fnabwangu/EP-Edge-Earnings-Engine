@@ -1,0 +1,8 @@
+[project]
+name = "ep-edge-earnings-engine"
+version = "0.1.0"
+description = "Evidence-first earnings propagation research scaffold"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

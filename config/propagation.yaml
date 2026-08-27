@@ -1,0 +1,11 @@
+propagation:
+  max_depth: 4
+  minimum_path_confidence: 0.35
+  minimum_economic_impact: 0.10
+  decay:
+    order_1: 0.70
+    order_2: 0.49
+    order_3: 0.34
+    order_4: 0.24
+  cycle_detection: true
+  redundant_path_discount: true
